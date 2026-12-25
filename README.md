@@ -42,65 +42,18 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## SaaS/Hosted Platforms
 
-
-
-- **[Oracle Cloud Infrastructure (OCI) Streaming & Queue](https://oracle.com)**  
-
-  Fully managed, Kafka-compatible real-time event streaming and durable message queuing service integrated with OCI GoldenGate, Functions, and Oracle Autonomous Database.
-
-
-
-- **[Confluent Cloud](https://confluent.io)**  
-
-  Cloud-native, fully managed Apache Kafka platform powered by the Kora engine featuring Freight/Enterprise clusters, Schema Registry, Tableflow (Iceberg), and managed Apache Flink.
-
-
-
-- **[CloudAMQP (Managed RabbitMQ & LavinMQ)](https://cloudamqp.com)**  
-
-  Leading managed message-broker-as-a-service hosting dedicated RabbitMQ and high-throughput LavinMQ clusters across AWS, GCP, Azure, and DigitalOcean with automated upgrades and monitoring.
-
-
-
-- **[Amazon SQS, SNS & EventBridge](https://amazon.com)**  
-
-  Serverless, infinitely scalable AWS messaging trio uniting durable standard/FIFO queues (SQS), high-fanout pub/sub notifications (SNS), and schema-validated event buses (EventBridge).
-
-
-
-- **[Microsoft Azure Service Bus & Event Hubs](https://microsoft.com)**  
-
-  Enterprise cloud messaging broker supporting AMQP 1.0 queues, pub/sub topics, sessions, dead-lettering, and Kafka-compatible Event Hubs telemetry ingestion.
-
-
-
-- **[Google Cloud Pub/Sub](https://google.com)**  
-
-  Globally distributed, serverless asynchronous messaging service engineered for at-least-once/exactly-once event ingestion, dead-letter topics, and real-time BigQuery/Dataflow streaming.
-
-
-
-- **[Redpanda Cloud](https://redpanda.com)**  
-
-  Kafka-API-compatible streaming data platform written in C++ delivering tiered object storage, ultra-low tail latency, and zero-JVM operational overhead across cloud and BYOC deployments.
-
-
-
-- **[Solace PubSub+](https://solace.com)**  
-
-  Enterprise event broker and event mesh platform supporting dynamic topic routing across AMQP, JMS, MQTT, REST, and WebSockets for hybrid cloud and IoT architectures.
-
-
-
-- **[Amazon MQ (Managed ActiveMQ & RabbitMQ)](https://amazon.com)**  
-
-  Managed message broker service for Apache ActiveMQ and RabbitMQ simplifying migration of legacy enterprise JMS, AMQP, STOMP, and OpenWire workloads to the cloud.
-
-
-
-- **[Synadia Cloud (Managed NATS.io)](https://synadia.com)**  
-
-  Globally distributed connectivity and messaging platform powered by NATS offering multi-cloud superclusters, edge leaf nodes, JetStream persistence, and built-in Key-Value/Object stores.
+| Product | Description | Pricing (Starting Tier) | Free Tier / Trial Limits |
+| :--- | :--- | :--- | :--- |
+| **[Oracle Cloud Infrastructure (OCI) Streaming & Queue](https://oracle.com)** | Fully managed, Kafka-compatible real-time event streaming and durable message queuing service integrated with OCI GoldenGate, Functions, and Oracle Autonomous Database. | Pay-as-you-go: billed per GB/hour storage & GB PUT/GET data transfer (standard tenancy starts at 50 partitions, 1 MB/s write, 2 MB/s read) | **30-day free trial** with **$300 in credits** (OCI Streaming is not included in Always Free) |
+| **[Confluent Cloud](https://confluent.io)** | Cloud-native, fully managed Apache Kafka platform powered by the Kora engine featuring Freight/Enterprise clusters, Schema Registry, Tableflow (Iceberg), and managed Apache Flink. | Consumption-based (CKUs/eCKUs billed hourly); Developer Support starts at **$29/mo** (or 5% of monthly usage) | **30-day free trial** with **$400 in free credits** (no upfront payment required) |
+| **[CloudAMQP (Managed RabbitMQ & LavinMQ)](https://cloudamqp.com)** | Leading managed message-broker-as-a-service hosting dedicated RabbitMQ and high-throughput LavinMQ clusters across AWS, GCP, Azure, and DigitalOcean with automated upgrades and monitoring. | Starts at **$0/mo** (Little Lemur shared plan) | **Free forever** (Little Lemur / Loyal Lemming): up to **2M messages/mo** and **40 concurrent connections** |
+| **[Amazon SQS, SNS & EventBridge](https://amazon.com)** | Serverless, infinitely scalable AWS messaging trio uniting durable standard/FIFO queues (SQS), high-fanout pub/sub notifications (SNS), and schema-validated event buses (EventBridge). | SQS: **$0.40/1M** Standard (**$0.50/1M** FIFO); SNS: **$0.50/1M** publishes; EventBridge: **$1.00/1M** custom events | **Free forever**: SQS **1M requests/mo**; SNS **1M publishes**, **100K HTTP/S**, **1K email**, **1M mobile push/mo**; EventBridge Scheduler **14M invocations/mo** & Schema Discovery **5M events/mo** |
+| **[Microsoft Azure Service Bus & Event Hubs](https://microsoft.com)** | Enterprise cloud messaging broker supporting AMQP 1.0 queues, pub/sub topics, sessions, dead-lettering, and Kafka-compatible Event Hubs telemetry ingestion. | Event Hubs Basic: **$0.015/TU/hr** (~**$10.95/mo**) + **$0.028/1M** ingress events; Standard: **$0.03/TU/hr** (~**$21.90/mo**) | No permanent free tier for Event Hubs; new Azure accounts include **$200 credit for 30 days** (Service Bus Standard base unit included in select Azure free monthly allowances) |
+| **[Google Cloud Pub/Sub](https://google.com)** | Globally distributed, serverless asynchronous messaging service engineered for at-least-once/exactly-once event ingestion, dead-letter topics, and real-time BigQuery/Dataflow streaming. | **$40 per TiB** (~**$0.039/GiB**) for message delivery throughput | **Free forever**: first **10 GiB/mo** of message delivery throughput & **first 24 hours** of message storage |
+| **[Redpanda Cloud](https://redpanda.com)** | Kafka-API-compatible streaming data platform written in C++ delivering tiered object storage, ultra-low tail latency, and zero-JVM operational overhead across cloud and BYOC deployments. | Serverless: **$0 base/cluster fee**, pay-as-you-go per GB written/read, stored, and active partitions | No permanent free-forever managed tier; **30-day trial** for Enterprise features (self-hosted Community Edition is free up to **50 CPU cores** across **3 nodes**) |
+| **[Solace PubSub+](https://solace.com)** | Enterprise event broker and event mesh platform supporting dynamic topic routing across AMQP, JMS, MQTT, REST, and WebSockets for hybrid cloud and IoT architectures. | Custom quote for managed HA cloud tiers (Foundation, Accelerate, Scale) | **30-day free trial** of PubSub+ Cloud (self-hosted PubSub+ Software Free Standard Edition is **free forever**) |
+| **[Amazon MQ (Managed ActiveMQ & RabbitMQ)](https://amazon.com)** | Managed message broker service for Apache ActiveMQ and RabbitMQ simplifying migration of legacy enterprise JMS, AMQP, STOMP, and OpenWire workloads to the cloud. | Pay-as-you-go hourly broker instance + GB-month storage (no minimum fee) | **750 hours/mo** of `mq.t3.micro` + **5 GB EFS** (ActiveMQ) or **20 GB EBS** (RabbitMQ) under AWS Free Tier (12-month / introductory credit terms) |
+| **[Synadia Cloud (Managed NATS.io)](https://synadia.com)** | Globally distributed connectivity and messaging platform powered by NATS offering multi-cloud superclusters, edge leaf nodes, JetStream persistence, and built-in Key-Value/Object stores. | Starter: **$49/mo** (3 accounts, 100 connections, 100 GiB data); Pro: **$199/mo** | **Free forever** (Personal Plan): **2 accounts**, **10 connections**, **2 leaf nodes**, **10 GiB** network data, **5 GiB** storage, **10 streams** |
 
 
 
