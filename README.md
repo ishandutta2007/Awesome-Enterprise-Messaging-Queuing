@@ -122,3 +122,14 @@ The global enterprise messaging and event streaming sector is a multi-billion-do
 ## 🤝 How to Contribute
 
 Contributions are welcome! Open a Pull Request to add or update entries. Please keep descriptions factual, include official links, and follow the existing table/list formatting.
+
+---
+
+## 💖 Support
+
+Thank you for visiting **Awesome Enterprise Messaging & Queuing**! If you found this curated list helpful, please consider:
+
+- ⭐ **Starring** the repository
+- 🍴 **Forking** and contributing new tools or updates
+- 📢 **Sharing** it with your team and community
+- ☕ **[Buying me a coffee / Sponsoring on GitHub](https://github.com/sponsors/ishandutta2007)**
