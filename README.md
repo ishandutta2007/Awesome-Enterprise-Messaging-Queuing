@@ -55,60 +55,60 @@ The global enterprise messaging and event streaming sector is a multi-billion-do
 
 ## 🛠️ Open-Source GitHub Projects
 
-*Sorted by GitHub Stars (descending).*
+*Sorted by GitHub_Stars (descending).*
 
-- **[Apache Kafka (`apache/kafka`)](https://github.com/apache/kafka)** [![GitHub stars](https://img.shields.io/github/stars/apache/kafka?style=social&color=white)](https://github.com/apache/kafka/stargazers)  
+- **[Apache Kafka (`apache/kafka`)](https://github.com/apache/kafka)** [![GitHub_Stars](https://img.shields.io/github/stars/apache/kafka?style=social&color=white)](https://github.com/apache/kafka/stargazers)  
   Flagship open-source distributed event streaming platform powering high-throughput, fault-tolerant publish-subscribe commit logs, Kafka Connect integrations, and KRaft consensus without ZooKeeper.
 
-- **[Celery (`celery/celery`)](https://github.com/celery/celery)** [![GitHub stars](https://img.shields.io/github/stars/celery/celery?style=social&color=white)](https://github.com/celery/celery/stargazers)  
+- **[Celery (`celery/celery`)](https://github.com/celery/celery)** [![GitHub_Stars](https://img.shields.io/github/stars/celery/celery?style=social&color=white)](https://github.com/celery/celery/stargazers)  
   Ubiquitous Python distributed task queue and asynchronous job worker system supporting RabbitMQ, Redis/Valkey, scheduling, retries, and workflows.
 
-- **[NATS (`nats-io/nats-server`)](https://github.com/nats-io/nats-server)** [![GitHub stars](https://img.shields.io/github/stars/nats-io/nats-server?style=social&color=white)](https://github.com/nats-io/nats-server/stargazers)  
+- **[NATS (`nats-io/nats-server`)](https://github.com/nats-io/nats-server)** [![GitHub_Stars](https://img.shields.io/github/stars/nats-io/nats-server?style=social&color=white)](https://github.com/nats-io/nats-server/stargazers)  
   Ultra-fast, lightweight, single-binary open-source distributed messaging system written in Go supporting Core NATS pub/sub, request-reply, JetStream at-least-once/exactly-once streaming, and edge leaf nodes.
 
-- **[EMQX (`emqx/emqx`)](https://github.com/emqx/emqx)** [![GitHub stars](https://img.shields.io/github/stars/emqx/emqx?style=social&color=white)](https://github.com/emqx/emqx/stargazers)  
+- **[EMQX (`emqx/emqx`)](https://github.com/emqx/emqx)** [![GitHub_Stars](https://img.shields.io/github/stars/emqx/emqx?style=social&color=white)](https://github.com/emqx/emqx/stargazers)  
   Massively scalable, cloud-native distributed MQTT 5.0 & 3.1.1 broker for IoT, connected vehicles, and real-time edge-to-cloud messaging.
 
-- **[Apache Pulsar (`apache/pulsar`)](https://github.com/apache/pulsar)** [![GitHub stars](https://img.shields.io/github/stars/apache/pulsar?style=social&color=white)](https://github.com/apache/pulsar/stargazers)  
+- **[Apache Pulsar (`apache/pulsar`)](https://github.com/apache/pulsar)** [![GitHub_Stars](https://img.shields.io/github/stars/apache/pulsar?style=social&color=white)](https://github.com/apache/pulsar/stargazers)  
   Cloud-native distributed messaging and streaming platform with compute-storage separation (Apache BookKeeper), multi-tenancy, and geo-replication.
 
-- **[Temporal (`temporalio/temporal`)](https://github.com/temporalio/temporal)** [![GitHub stars](https://img.shields.io/github/stars/temporalio/temporal?style=social&color=white)](https://github.com/temporalio/temporal/stargazers)  
+- **[Temporal (`temporalio/temporal`)](https://github.com/temporalio/temporal)** [![GitHub_Stars](https://img.shields.io/github/stars/temporalio/temporal?style=social&color=white)](https://github.com/temporalio/temporal/stargazers)  
   Mission-critical open-source durable execution and task-queue engine guaranteeing fault-tolerant, stateful workflow orchestration across distributed microservices.
 
-- **[RabbitMQ (`rabbitmq/rabbitmq-server`)](https://github.com/rabbitmq/rabbitmq-server)** [![GitHub stars](https://img.shields.io/github/stars/rabbitmq/rabbitmq-server?style=social&color=white)](https://github.com/rabbitmq/rabbitmq-server/stargazers)  
+- **[RabbitMQ (`rabbitmq/rabbitmq-server`)](https://github.com/rabbitmq/rabbitmq-server)** [![GitHub_Stars](https://img.shields.io/github/stars/rabbitmq/rabbitmq-server?style=social&color=white)](https://github.com/rabbitmq/rabbitmq-server/stargazers)  
   Industry-standard, battle-tested open-source multi-protocol message broker written in Erlang/OTP supporting AMQP 0-9-1, AMQP 1.0, MQTT, STOMP, Raft-replicated Quorum Queues, and Streams.
 
-- **[Redpanda (`redpanda-data/redpanda`)](https://github.com/redpanda-data/redpanda)** [![GitHub stars](https://img.shields.io/github/stars/redpanda-data/redpanda?style=social&color=white)](https://github.com/redpanda-data/redpanda/stargazers)  
+- **[Redpanda (`redpanda-data/redpanda`)](https://github.com/redpanda-data/redpanda)** [![GitHub_Stars](https://img.shields.io/github/stars/redpanda-data/redpanda?style=social&color=white)](https://github.com/redpanda-data/redpanda/stargazers)  
   Kafka-API-compatible streaming data platform written in C++ using Seastar thread-per-core architecture for ultra-low tail latency and zero JVM overhead.
 
-- **[ZeroMQ (`zeromq/libzmq`)](https://github.com/zeromq/libzmq)** [![GitHub stars](https://img.shields.io/github/stars/zeromq/libzmq?style=social&color=white)](https://github.com/zeromq/libzmq/stargazers)  
+- **[ZeroMQ (`zeromq/libzmq`)](https://github.com/zeromq/libzmq)** [![GitHub_Stars](https://img.shields.io/github/stars/zeromq/libzmq?style=social&color=white)](https://github.com/zeromq/libzmq/stargazers)  
   Ultra-low-latency, brokerless open-source asynchronous messaging library providing high-speed socket patterns (Pub/Sub, Push/Pull, Router/Dealer) over TCP, IPC, and in-process transports.
 
-- **[KEDA (`kedacore/keda`)](https://github.com/kedacore/keda)** [![GitHub stars](https://img.shields.io/github/stars/kedacore/keda?style=social&color=white)](https://github.com/kedacore/keda/stargazers)  
+- **[KEDA (`kedacore/keda`)](https://github.com/kedacore/keda)** [![GitHub_Stars](https://img.shields.io/github/stars/kedacore/keda?style=social&color=white)](https://github.com/kedacore/keda/stargazers)  
   CNCF graduated event-driven autoscaler dynamically scaling Kubernetes consumer pods from `0 -> N` based on Kafka consumer lag, RabbitMQ queue depth, NATS JetStream, or SQS metrics.
 
-- **[Redpanda Connect (`redpanda-data/connect`)](https://github.com/redpanda-data/connect)** [![GitHub stars](https://img.shields.io/github/stars/redpanda-data/connect?style=social&color=white)](https://github.com/redpanda-data/connect/stargazers)  
+- **[Redpanda Connect (`redpanda-data/connect`)](https://github.com/redpanda-data/connect)** [![GitHub_Stars](https://img.shields.io/github/stars/redpanda-data/connect?style=social&color=white)](https://github.com/redpanda-data/connect/stargazers)  
   Fast, single-binary open-source stream processor and message bridge written in Go routing and transforming payloads seamlessly between Kafka, NATS, RabbitMQ, SQS, S3, and HTTP.
 
-- **[Aeron (`real-logic/aeron`)](https://github.com/real-logic/aeron)** [![GitHub stars](https://img.shields.io/github/stars/real-logic/aeron?style=social&color=white)](https://github.com/real-logic/aeron/stargazers)  
+- **[Aeron (`real-logic/aeron`)](https://github.com/real-logic/aeron)** [![GitHub_Stars](https://img.shields.io/github/stars/real-logic/aeron?style=social&color=white)](https://github.com/real-logic/aeron/stargazers)  
   Financial-grade, ultra-low-latency open-source reliable UDP unicast, UDP multicast, and IPC message transport engineered in Java and C++ for sub-microsecond capital markets and gaming pipelines.
 
-- **[BullMQ (`taskforcesh/bullmq`)](https://github.com/taskforcesh/bullmq)** [![GitHub stars](https://img.shields.io/github/stars/taskforcesh/bullmq?style=social&color=white)](https://github.com/taskforcesh/bullmq/stargazers)  
+- **[BullMQ (`taskforcesh/bullmq`)](https://github.com/taskforcesh/bullmq)** [![GitHub_Stars](https://img.shields.io/github/stars/taskforcesh/bullmq?style=social&color=white)](https://github.com/taskforcesh/bullmq/stargazers)  
   High-performance Node.js/TypeScript distributed background job and task queue backed by Redis/Valkey featuring delayed jobs, rate-limited workers, parent-child flows, and retries.
 
-- **[Strimzi (`strimzi/strimzi-kafka-operator`)](https://github.com/strimzi/strimzi-kafka-operator)** [![GitHub stars](https://img.shields.io/github/stars/strimzi/strimzi-kafka-operator?style=social&color=white)](https://github.com/strimzi/strimzi-kafka-operator/stargazers)  
+- **[Strimzi (`strimzi/strimzi-kafka-operator`)](https://github.com/strimzi/strimzi-kafka-operator)** [![GitHub_Stars](https://img.shields.io/github/stars/strimzi/strimzi-kafka-operator?style=social&color=white)](https://github.com/strimzi/strimzi-kafka-operator/stargazers)  
   CNCF open-source Kubernetes Operator automating the deployment, rolling upgrades, TLS certificate management, Cruise Control rebalancing, and MirrorMaker2 replication of Apache Kafka.
 
-- **[River (`riverqueue/river`)](https://github.com/riverqueue/river)** [![GitHub stars](https://img.shields.io/github/stars/riverqueue/river?style=social&color=white)](https://github.com/riverqueue/river/stargazers)  
+- **[River (`riverqueue/river`)](https://github.com/riverqueue/river)** [![GitHub_Stars](https://img.shields.io/github/stars/riverqueue/river?style=social&color=white)](https://github.com/riverqueue/river/stargazers)  
   Modern open-source transactional job queue built in Go directly on PostgreSQL (`SKIP LOCKED` and `LISTEN/NOTIFY`) enabling atomic enqueueing inside existing database transactions.
 
-- **[Apache Iggy (`apache/iggy`)](https://github.com/apache/iggy)** [![GitHub stars](https://img.shields.io/github/stars/apache/iggy?style=social&color=white)](https://github.com/apache/iggy/stargazers)  
+- **[Apache Iggy (`apache/iggy`)](https://github.com/apache/iggy)** [![GitHub_Stars](https://img.shields.io/github/stars/apache/iggy?style=social&color=white)](https://github.com/apache/iggy/stargazers)  
   Persistent, high-throughput message streaming platform written in Rust supporting QUIC, TCP, and HTTP transports with zero-copy serialization.
 
-- **[Apache ActiveMQ Artemis (`apache/activemq-artemis`)](https://github.com/apache/activemq-artemis)** [![GitHub stars](https://img.shields.io/github/stars/apache/activemq-artemis?style=social&color=white)](https://github.com/apache/activemq-artemis/stargazers)  
+- **[Apache ActiveMQ Artemis (`apache/activemq-artemis`)](https://github.com/apache/activemq-artemis)** [![GitHub_Stars](https://img.shields.io/github/stars/apache/activemq-artemis?style=social&color=white)](https://github.com/apache/activemq-artemis/stargazers)  
   High-performance, non-blocking asynchronous messaging broker supporting JMS, AMQP 1.0, STOMP, MQTT, and OpenWire.
 
-- **[Apicurio Registry (`Apicurio/apicurio-registry`)](https://github.com/Apicurio/apicurio-registry)** [![GitHub stars](https://img.shields.io/github/stars/Apicurio/apicurio-registry?style=social&color=white)](https://github.com/Apicurio/apicurio-registry/stargazers)  
+- **[Apicurio Registry (`Apicurio/apicurio-registry`)](https://github.com/Apicurio/apicurio-registry)** [![GitHub_Stars](https://img.shields.io/github/stars/Apicurio/apicurio-registry?style=social&color=white)](https://github.com/Apicurio/apicurio-registry/stargazers)  
   Leading open-source Schema Registry (Avro, Protobuf, JSON Schema, AsyncAPI) enforcing data contracts and backward/forward compatibility across event streams.
 
 ---
